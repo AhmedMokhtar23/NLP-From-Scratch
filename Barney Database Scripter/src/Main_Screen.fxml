@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox spacing="10.0" xmlns="http://javafx.com/javafx/8.0.112" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+      <VBox>
+         <children>
+            <HBox spacing="10.0">
+               <children>
+                  <Label text="Script Location">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txt_script_location" editable="false" prefWidth="220.0" />
+                  <Button fx:id="btn_open" mnemonicParsing="false" prefWidth="60.0" text="open">
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="btn_create" mnemonicParsing="false" prefWidth="60.0" text="create" />
+                  <Button fx:id="btn_close" disable="true" mnemonicParsing="false" prefWidth="60.0" text="Close" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding></HBox>
+              <TabPane fx:id="insert_pane" disable="true" tabClosingPolicy="UNAVAILABLE">
+                  <tabs>
+                      <Tab text="Pronoun">
+                          <content>
+                              <VBox alignment="CENTER" fillWidth="false" spacing="20.0">
+                                  <children>
+                                      <HBox spacing="10.0">
+                                          <children>
+                                              <Label prefWidth="78.0" text="Doer">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Label>
+                                              <TextField fx:id="txt_pronoun_doer" />
+                                          </children>
+                                          <VBox.margin>
+                                              <Insets />
+                                          </VBox.margin>
+                                      </HBox>
+                                      <HBox spacing="10.0">
+                                          <children>
+                                              <Label prefWidth="78.0" text="Done">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Label>
+                                              <TextField fx:id="txt_pronoun_done" />
+                                          </children>
+                                          <VBox.margin>
+                                              <Insets />
+                                          </VBox.margin>
+                                      </HBox>
+                                      <HBox spacing="10.0">
+                                          <children>
+                                              <Label prefWidth="78.0" text="possessor pre">
+                                                  <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                  </font>
+                                    </Label>
+                                              <TextField fx:id="txt_pronoun_possessor_pre" />
+                                          </children>
+                                          <VBox.margin>
+                                              <Insets />
+                                          </VBox.margin>
+                                      </HBox>
+                                      <HBox spacing="10.0">
+                                          <children>
+                                              <Label prefWidth="78.0" text="possessor pos">
+                                                  <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                  </font>
+                                    </Label>
+                                              <TextField fx:id="txt_pronoun_possessor_pos" />
+                                          </children>
+                                          <VBox.margin>
+                                              <Insets />
+                                          </VBox.margin>
+                                      </HBox>
+                                      <HBox alignment="CENTER" spacing="20.0">
+                                          <children>
+                                              <Button fx:id="btn_pronoun_clear" mnemonicParsing="false" prefWidth="100.0" text="Clear" />
+                                    <Button fx:id="btn_pronoun_delete" mnemonicParsing="false" prefWidth="100.0" text="Delete" />
+                                              <Button fx:id="btn_pronoun_insert" mnemonicParsing="false" prefWidth="100.0" text="Insert" />
+                                          </children>
+                                          <VBox.margin>
+                                              <Insets />
+                                          </VBox.margin>
+                                      </HBox>
+                                  </children>
+                                  <padding>
+                                      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                  </padding>
+                              </VBox>
+      
+                          </content>
+                      </Tab>
+                      <Tab text="Verb">
+                          <content>
+                              <VBox spacing="10.0">
+                                  <children>
+                                      <HBox spacing="10.0">
+                                          <children>
+                                              <Label text="Infinitive">
+                                                  <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                  </font>
+                                              </Label>
+                                              <TextField fx:id="txt_verb_infinitive" />
+                                    <Label text="Type">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <ChoiceBox fx:id="chs_verb_type" prefWidth="150.0" />
+                                          </children>
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                                      </HBox>
+                                      <Separator prefWidth="200.0">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Separator>
+                                      <HBox spacing="10.0">
+                                          <children>
+                                              <VBox fillWidth="false" prefWidth="50.0" spacing="10.0">
+                                                  <children>
+                                                      <Label text="      " />
+                                                      <Label prefHeight="25.0" text="He">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <Label prefHeight="25.0" text="She">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <Label prefHeight="25.0" text="It">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <Label prefHeight="25.0" text="I">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <Label prefHeight="25.0" text="You">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <Label prefHeight="25.0" text="We">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <Label prefHeight="25.0" text="They">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                  </children>
+                                              </VBox>
+                                              <VBox fillWidth="false" spacing="10.0">
+                                                  <children>
+                                                      <Label prefWidth="110.0" text="Present Simple">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <TextField fx:id="txt_verb_he_present_simple" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_she_present_simple" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_it_present_simple" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_i_present_simple" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_you_present_simple" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_we_present_simple" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_they_present_simple" prefWidth="110.0" />
+                                                  </children>
+                                              </VBox>
+                                              <VBox fillWidth="false" spacing="10.0">
+                                                  <children>
+                                                      <Label alignment="CENTER" prefWidth="110.0" text="Present Continous">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <TextField fx:id="txt_verb_he_present_continous" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_she_present_continous" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_it_present_continous" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_i_present_continous" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_you_present_continous" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_we_present_continous" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_they_present_continous" prefWidth="110.0" />
+                                                  </children>
+                                              </VBox>
+                                              <VBox fillWidth="false" spacing="10.0">
+                                                  <children>
+                                                      <Label prefWidth="110.0" text="Past" textAlignment="CENTER">
+                                                          <font>
+                                                              <Font name="System Bold" size="12.0" />
+                                                          </font>
+                                                      </Label>
+                                                      <TextField fx:id="txt_verb_he_past" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_she_past" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_it_past" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_i_past" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_you_past" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_we_past" prefWidth="110.0" />
+                                                      <TextField fx:id="txt_verb_they_past" prefWidth="110.0" />
+                                                  </children>
+                                              </VBox>
+                                              <VBox fillWidth="false" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="110.0" text="Past Participle">
+                                             <font>
+                                                <Font name="System Bold" size="12.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="txt_verb_he_past_participle" prefWidth="110.0" />
+                                           <TextField fx:id="txt_verb_she_past_participle" prefWidth="110.0" />
+                                           <TextField fx:id="txt_verb_it_past_participle" prefWidth="110.0" />
+                                           <TextField fx:id="txt_verb_i_past_participle" prefWidth="110.0" />
+                                           <TextField fx:id="txt_verb_you_past_participle" prefWidth="110.0" />
+                                           <TextField fx:id="txt_verb_we_past_participle" prefWidth="110.0" />
+                                           <TextField fx:id="txt_verb_they_past_participle" prefWidth="110.0" />
+                                       </children>
+                                    </VBox>
+                                          </children>
+                                      </HBox>
+                              <Separator prefWidth="200.0">
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" />
+                                 </VBox.margin>
+                              </Separator>
+                              <HBox alignment="CENTER" spacing="20.0">
+                                 <children>
+                                    <Button fx:id="btn_verb_clear" mnemonicParsing="false" prefWidth="100.0" text="Clear" />
+                                     <Button fx:id="btn_verb_delete" mnemonicParsing="false" prefWidth="100.0" text="Delete" />
+                                    <Button fx:id="btn_verb_insert" mnemonicParsing="false" prefWidth="100.0" text="Insert" />
+                                 </children>
+                                 <padding>
+                                    <Insets left="100.0" right="100.0" />
+                                 </padding>
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </HBox>
+                                  </children>
+                                  <padding>
+                                      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                  </padding>
+                              </VBox>
+                          </content>
+                      </Tab>
+                      <Tab text="Adjective">
+                     <content>
+                        <VBox alignment="CENTER" fillWidth="false" spacing="10.0">
+                           <children>
+                              <HBox alignment="CENTER" spacing="10.0">
+                                 <children>
+                                    <Label text="Adjective">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <TextField fx:id="txt_adjective_adjective" prefWidth="100.0" />
+                                     <Label text="Negation">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                     <TextField fx:id="txt_adjective_negation" prefWidth="100.0" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </VBox.margin></HBox>
+                              <HBox alignment="CENTER" spacing="10.0">
+                                 <children>
+                                    <Label text="Comperative">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <TextField fx:id="txt_adjective_comperative" prefWidth="100.0" />
+                                     <Label text="Superlative">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                     <TextField fx:id="txt_adjective_superlative" prefWidth="100.0" />
+                                     <Label text="adverb">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                     <TextField fx:id="txt_adjective_adverb" prefWidth="100.0" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </VBox.margin></HBox>
+                              <HBox spacing="20.0">
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </VBox.margin>
+                                 <children>
+                                    <Button fx:id="btn_adjective_clear" mnemonicParsing="false" prefWidth="100.0" text="Clear" />
+                                    <Button fx:id="btn_adjective_delete" mnemonicParsing="false" prefWidth="100.0" text="Delete" />
+                                    <Button fx:id="btn_adjective_insert" mnemonicParsing="false" prefWidth="100.0" text="Insert" />
+                                 </children></HBox>
+                           </children>
+                        </VBox>
+                     </content></Tab>
+                      <Tab text="Infinitive">
+                     <content>
+                        <VBox alignment="CENTER" fillWidth="false" spacing="20.0">
+                           <children>
+                              <HBox fillHeight="false" spacing="10.0">
+                                 <children>
+                                    <Label text="Infinitive">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="txt_infinitive_infinitive" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" />
+                                 </VBox.margin></HBox>
+                               <HBox fillHeight="false" spacing="10.0">
+                                   <children>
+                                       <Label prefWidth="40.0" text="Done">
+                                           <font>
+                                               <Font name="System Bold" size="12.0" />
+                                           </font>
+                                       </Label>
+                                       <TextField fx:id="txt_infinitive_done" />
+                                       <Label prefWidth="40.0" text="Doer">
+                                           <font>
+                                               <Font name="System Bold" size="12.0" />
+                                           </font>
+                                       </Label>
+                                       <TextField fx:id="txt_infinitive_doer" />
+                                   </children></HBox>
+                               <HBox fillHeight="false" spacing="10.0">
+                                   <children>
+                                       <Label prefWidth="40.0" text="Doable">
+                                           <font>
+                                               <Font name="System Bold" size="12.0" />
+                                           </font>
+                                       </Label>
+                                       <TextField fx:id="txt_infinitive_doable" />
+                                       <Label prefWidth="40.0" text="Dofull">
+                                           <font>
+                                               <Font name="System Bold" size="12.0" />
+                                           </font>
+                                       </Label>
+                                       <TextField fx:id="txt_infinitive_dofull" />
+                                   </children></HBox>
+                               <HBox fillHeight="false" spacing="10.0">
+                                   <children>
+                                       <Label text="Doless">
+                                           <font>
+                                               <Font name="System Bold" size="12.0" />
+                                           </font>
+                                       </Label>
+                                       <TextField fx:id="txt_infinitive_doless" />
+                                   </children></HBox>
+                              <HBox spacing="20.0">
+                                 <children>
+                                    <Button fx:id="btn_infinitive_clear" mnemonicParsing="false" prefWidth="100.0" text="Clear" />
+                                    <Button fx:id="btn_infinitive_delete" mnemonicParsing="false" prefWidth="100.0" text="Delete" />
+                                    <Button fx:id="btn_infinitive_insert" mnemonicParsing="false" prefWidth="100.0" text="Insert" />
+                                 </children>
+                              </HBox>
+                           </children>
+                           <padding>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </padding>
+                        </VBox>
+                     </content></Tab>
+                      <Tab text="Other">
+                     <content>
+                        <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="100.0" spacing="20.0">
+                           <children>
+                               <HBox fillHeight="false" spacing="10.0">
+                                 <children>
+                                    <Label prefWidth="70.0" text="Noun">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <TextField fx:id="txt_other_noun" prefWidth="120.0" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                                 <padding>
+                                    <Insets left="100.0" />
+                                 </padding></HBox>
+                              <Separator prefWidth="500.0" />
+                               <HBox fillHeight="false" spacing="10.0">
+                                 <children>
+                                    <Label prefWidth="70.0" text="Person">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <TextField fx:id="txt_other_person" prefWidth="120.0" />
+                                    <Label prefWidth="41.0" text="Gendre">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <ChoiceBox fx:id="chs_other_person_t" prefWidth="120.0" />
+                                 </children>
+                                 <padding>
+                                    <Insets left="100.0" />
+                                 </padding></HBox>
+                              <Separator prefWidth="500.0" />
+                               <HBox fillHeight="false" spacing="10.0">
+                                 <children>
+                                    <Label prefWidth="70.0" text="Link">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <TextField fx:id="txt_other_conjenctive" prefWidth="120.0" />
+                                    <Label prefWidth="41.0" text="Type">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                    <ChoiceBox fx:id="chs_other_conjenctive_t" prefWidth="120.0" />
+                                 </children>
+                                 <padding>
+                                    <Insets left="100.0" />
+                                 </padding></HBox>
+                              <Separator prefWidth="500.0" />
+                               <HBox fillHeight="false" spacing="10.0">
+                                 <children>
+                                    <Button fx:id="btn_other_clear" mnemonicParsing="false" prefWidth="100.0" text="Clear" />
+                                    <Button fx:id="btn_other_delete" mnemonicParsing="false" prefWidth="100.0" text="Delete" />
+                                    <Button fx:id="btn_other_insert" mnemonicParsing="false" prefWidth="100.0" text="Insert" />
+                                 </children>
+                                 <padding>
+                                    <Insets left="100.0" />
+                                 </padding>
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin></HBox>
+                           </children>
+                        </VBox>
+                     </content></Tab>
+                  </tabs>
+              </TabPane>
+         </children>
+      </VBox>
+        <Separator orientation="VERTICAL" prefHeight="200.0" />
+        <VBox>
+            <children>
+                <Label fx:id="lbl_script" alignment="CENTER" text="No Script Is Loaded">
+                    <VBox.margin>
+                        <Insets bottom="5.0" />
+                    </VBox.margin>
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+            <Label fx:id="lbl_script_path">
+               <VBox.margin>
+                  <Insets bottom="5.0" />
+               </VBox.margin></Label>
+                <ListView fx:id="lst_statments" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" />
+            <HBox fx:id="edit_pane" disable="true" spacing="25.0">
+               <children>
+                  <Button fx:id="btn_delete" disable="true" mnemonicParsing="false" prefWidth="100.0" text="Delete" />
+                  <Button fx:id="btn_clear" mnemonicParsing="false" prefWidth="100.0" text="Clear" />
+                  <Button fx:id="btn_save" disable="true" mnemonicParsing="false" prefWidth="100.0" text="Save" />
+                  <Button fx:id="btn_execute" mnemonicParsing="false" prefWidth="100.0" text="Execute" />
+               </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </VBox.margin>
+            </HBox>
+            </children>
+        </VBox>
+    </children>
+    <padding>
+        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+    </padding>
+</HBox>

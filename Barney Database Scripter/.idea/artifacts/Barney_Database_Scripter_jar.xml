@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Barney Database Scripter:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Barney_Database_Scripter_jar</output-path>
+    <root id="archive" name="Barney Database Scripter.jar">
+      <element id="module-output" name="Barney Database Scripter" />
+      <element id="extracted-dir" path="E:/Programmes/Developer/JAVA/mysql-connector.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

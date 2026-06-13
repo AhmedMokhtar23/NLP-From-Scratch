@@ -1,0 +1,76 @@
+{
+  "modules": [
+    {
+      "position": "module", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Conditional","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.WildCard", "mandatory": true, "allowed": ["if"]},
+        {"position": "element", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Phrase", "parsable": true, "mandatory": true,"elements":[],
+          "forbidden": [{"position": "module", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Conditional"}]},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.WildCard", "mandatory": true, "allowed": ["then"]},
+        {"position": "element", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Phrase", "parsable": true, "mandatory": true,"elements":[],
+          "forbidden": [{"position": "module", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Conditional"}]}]
+    },
+    {
+      "position": "module", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Verbal","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Noun", "parsable": true, "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Verb", "parsable": true, "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Noun", "parsable": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Noun", "parsable": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Adverb", "parsable": true}
+      ]
+    },
+    {
+      "position": "module", "module_type": "phrase", "phrase_type": "Languages.English.Phrases.Adjectival","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Noun", "parsable": true, "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Verb_ToBe", "parsable": true, "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Adjective", "parsable": true, "mandatory": true}
+      ]
+    },
+    {
+      "position": "module", "module_type": "subphrase", "subphrase_type": "Languages.English.Phrases.Verb_near_future", "word_type": "Languages.English.Words.Verb","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Verb_ToBe", "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Verb_Go_PresentContinous", "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Link_Preposition", "word": "to", "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Verb_General_Infinitive", "mandatory": true}
+      ]
+    },
+    {
+      "position": "module", "module_type": "subphrase", "subphrase_type": "Languages.English.Phrases.Noun_one", "word_type": "Languages.English.Words.Noun","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Identifier"},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Adjective", "parsable": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Noun", "parsable": true, "mandatory": true}
+      ]
+    },
+    {
+      "position": "module", "module_type": "subphrase", "subphrase_type": "Languages.English.Phrases.Verb_one", "word_type": "Languages.English.Words.Verb","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Verb", "parsable": true, "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Link_Preposition"},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Adverb", "parsable": true}
+      ]
+    },
+    {
+      "position": "module", "module_type": "subphrase", "subphrase_type": "Languages.English.Phrases.Adjective_compare", "word_type": "Languages.English.Words.Adjective_Adjective","linkable":true,
+      "elements": [
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Comparative", "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.WildCard", "word": "to", "mandatory": true},
+        {"position": "element", "module_type": "word", "word_type": "Languages.English.Words.Noun", "parsable": true, "mandatory": true}
+      ]
+    },
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.WildCard"},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Noun","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Verb","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Adjective","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Identifier"},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Comparative","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Link_Preposition","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Adjective_Adverb","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Verb_General_Infinitive","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Verb_Go_PresentContinous","linkable":true},
+    {"position": "module", "module_type": "word", "word_type": "Languages.English.Words.Verb_ToBe"}
+  ]
+}

@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Barney:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Barney_jar</output-path>
+    <root id="archive" name="Barney.jar">
+      <element id="module-output" name="Barney" />
+      <element id="extracted-dir" path="$KOTLIN_BUNDLED$/lib/kotlin-runtime.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$KOTLIN_BUNDLED$/lib/kotlin-reflect.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="E:/Programmes/Developer/JAVA/mysql-connector.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
